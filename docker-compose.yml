@@ -1,0 +1,10 @@
+services:
+  angular:
+    build: .
+    working_dir: /app/frontend
+    ports:
+      - "4200:4200"
+    volumes:
+      - .:/app
+    stdin_open: true
+    tty: true
